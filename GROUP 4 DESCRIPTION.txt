@@ -14,3 +14,8 @@ Short Description:
  A web-based system designed to manage, monitor, and track maintenance requests and equipment conditions in the BCC College Department. It helps administrators record facility issues, assign maintenance tasks, and monitor repair progress.
  AI Feature Description: 
 Uses Machine Learning to analyze equipment maintenance records and reported issues to identify possible equipment failures. It helps administrators detect potential problems early and perform preventive maintenance.
+
+To start server type in terminal
+node src/server.js
+To stop
+Ctrl + C
